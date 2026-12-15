@@ -23,82 +23,82 @@ buttons:
 projects:
 - name: Copkit EU
   logo: /images/sections/projects/copkit.png
-  role: Contributor
+  role: Colaborador
   timeline: "Nov 2018 - 2021"
   url: https://www.copkit.eu/ # If your project is a public repo on GitHub, then provide this link. it will show star count.
   #url: ""  # If your project is not a public repo but it has a website or any external details url then provide it here. don't provide "repo" and "url" simultaneously.
-  summary: The COPKIT project focuses on the problem of analysing, investigating, mitigating and preventing the use of new information and communication technologies by organised crime and terrorist groups. For this purpose, COPKIT proposes an intelligence-led Early Warning (EW) / Early Action (EA) system for both strategic and operational levels.
+  summary: El proyecto COPKIT aborda el análisis, la investigación, la mitigación y la prevención del uso de las nuevas tecnologías de la información y la comunicación por parte del crimen organizado y los grupos terroristas. Para ello, COPKIT propone un sistema de alerta temprana (EW) y acción temprana (EA) basado en inteligencia, tanto a nivel estratégico como operativo.
   tags: ["professional", "ciber-crime", "EU project"]
 
 - name: EnergyInTime
   logo: /images/sections/projects/EiT.png
-  role: Contributor
+  role: Colaborador
   timeline: "Nov 2015 - 2017"
   url: https://www.energyintime.eu/ # If your project is a public repo on GitHub, then provide this link. it will show star count.
   #url: ""  # If your project is not a public repo but it has a website or any external details url then provide it here. don't provide "repo" and "url" simultaneously.
-  summary: The aim of the project is to develop a Smart Energy Simulation Based Control method which will reduce the energy consumption in the operational stage of existing non-residential buildings, resulting in energy savings of up to 20%.
+  summary: El objetivo del proyecto es desarrollar un método de control inteligente basado en simulación energética que reduzca el consumo de energía en la fase de explotación de edificios no residenciales existentes, con ahorros de hasta el 20 %.
   tags: ["professional", "Energy", "EU project"]
 
 - name: BIGDATAMED
   logo: /images/sections/projects/BigDatamed.png
-  role: Contributor
+  role: Colaborador
   timeline: "Nov 2020 - 2023"
   #url: https://www.energyintime.eu/ # If your project is a public repo on GitHub, then provide this link. it will show star count.
   #url: ""  # If your project is not a public repo but it has a website or any external details url then provide it here. don't provide "repo" and "url" simultaneously.
-  summary: "Data analysis in medicine: from medical records to Big Data."
+  summary: "Análisis de datos en medicina: de la historia clínica al Big Data."
   tags: ["professional", "health", "National project"]
 
 - name: PROFICIENT
   logo: /images/sections/projects/Proficient.png
-  role: Contributor
+  role: Colaborador
   timeline: "Nov 2018 - 2021"
   url: https://jgromero.github.io/proficient/ # If your project is a public repo on GitHub, then provide this link. it will show star count.
   #url: ""  # If your project is not a public repo but it has a website or any external details url then provide it here. don't provide "repo" and "url" simultaneously.
-  summary: "Deep Learning for Energy-Efficient Building Control\n
-PROFICIENT  developing novel deep reinforcement learning techniques capable of:
-(1) learning a more efficient predictive model of the building from sensor data;
-and (2) optimizing the computation of operational plans without using heuristic knowledge."
+  summary: "Deep Learning para el control energéticamente eficiente de edificios.\n
+PROFICIENT desarrolla nuevas técnicas de aprendizaje por refuerzo profundo capaces de:
+(1) aprender un modelo predictivo más eficiente del edificio a partir de datos de sensores;
+y (2) optimizar el cálculo de planes operativos sin usar conocimiento heurístico."
   tags: ["professional", "Energy", "National project"]
 
-- name: Intelligent data analytics for energy efficiency management in distributed installations
+- name: Análisis inteligente de datos para la gestión de la eficiencia energética en instalaciones distribuidas
   logo: /images/sections/projects/Proficient.png
-  role: Contributor
+  role: Colaborador
   timeline: "Nov 2016 - 2019"
   #url: https://jgromero.github.io/proficient/ # If your project is a public repo on GitHub, then provide this link. it will show star count.
   #url: ""  # If your project is not a public repo but it has a website or any external details url then provide it here. don't provide "repo" and "url" simultaneously.
-  summary: "Application of data mining and artificial intelligence techniques to sensorised buildings to improve maintenance and energy efficiency."
+  summary: "Aplicación de técnicas de minería de datos e inteligencia artificial a edificios sensorizados para mejorar el mantenimiento y la eficiencia energética."
   tags: ["professional", "Energy", "National project"]
 
 - name: CUSTOMAI
-  role: Contributor
+  role: Colaborador
   timeline: "Actual"
   url: "https://produccioncientifica.ugr.es/investigadores/453606/proyectos"
   summary: "Tecnologías de IA para mejorar las capacidades, la eficiencia y la eficacia en aduanas."
   tags: ["professional", "AI", "Security"]
 
 - name: BAG-INTEL
-  role: Contributor
+  role: Colaborador
   timeline: "Actual"
   url: "https://produccioncientifica.ugr.es/investigadores/453606/proyectos"
   summary: "Sistema inteligente para mejorar la eficiencia y eficacia del control aduanero del equipaje de pasajeros procedentes de vuelos internacionales."
   tags: ["professional", "AI", "Security"]
 
 - name: Transformers federados con datos sensibles multimodales
-  role: Contributor
+  role: Colaborador
   timeline: "Actual"
   url: "https://produccioncientifica.ugr.es/investigadores/453606/proyectos"
   summary: "Transformers federados con datos sensibles multimodales para el aprendizaje seguro y la colaboración en entornos distribuidos, con aplicaciones en salud."
   tags: ["professional", "health", "Federated Learning"]
 
 - name: BIDSAT - Big Data Stream Analysis Toolbox
-  role: Contributor
+  role: Colaborador
   timeline: "2023"
   url: "https://produccioncientifica.ugr.es/investigadores/453606/proyectos"
   summary: "Big Data Stream Analysis Toolbox, aplicado a un caso de uso real para la detección de cyberbullying."
   tags: ["professional", "cyber-crime", "Big Data"]
 
 - name: SAPIENS
-  role: Contributor
+  role: Colaborador
   timeline: "2022"
   url: "https://produccioncientifica.ugr.es/investigadores/453606/proyectos"
   summary: "Análisis de tendencias y desinformación desde una perspectiva temporal en redes sociales."

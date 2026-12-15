@@ -11,9 +11,9 @@ section:
 # Your Skills.
 # Give a summary of you each skill in the summary section.
 skills:
-- name: Artificial Inteligence
+- name: Artificial Intelligence
   logo: "/images/sections/skills/IA.png"
-  summary: "Capable of deploying, managing application on Kubernetes. Experienced in writing Kubernetes controllers for CRDs."
+  summary: "Research and development of artificial intelligence and machine learning applications: data mining, association rules, natural language processing and explainable AI."
   url: "https://www.ciencia.gob.es/portal/site/MICINN/menuitem.26172fcf4eb029fa6ec7da6901432ea0/?vgnextoid=70fcdb77ec929610VgnVCM1000001d04140aRCRD&lang_choosen=en"
 
 - name: Big Data

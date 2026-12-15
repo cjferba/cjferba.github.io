@@ -5,6 +5,9 @@ on:
   push:
     branches:
     - source
+  # lets the "Update citations" workflow (or you, from the Actions tab)
+  # redeploy without a push: pushes made by GITHUB_TOKEN don't trigger this.
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -21,11 +24,17 @@ jobs:
     steps:
     # checkout to the commit that has been pushed
     - uses: actions/checkout@v4
+      with:
+        # full history so enableGitInfo can give each page a real
+        # last-modified date (used in the sitemap)
+        fetch-depth: 0
 
     - name: Setup Hugo
       uses: peaceiris/actions-hugo@v3
       with:
-        hugo-version: 'latest'
+        # Pinned: 'latest' broke the build in July 2026. Bump deliberately
+        # (and check the build) when you want a newer Hugo.
+        hugo-version: '0.152.2'
         extended: true
 
     - name: Update Hugo Modules
@@ -34,7 +43,7 @@ jobs:
     - name: Setup Node
       uses: actions/setup-node@v4
       with:
-        node-version: 20
+        node-version: 22
 
     - name: Install node modules
       run: |

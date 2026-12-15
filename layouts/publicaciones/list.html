@@ -19,9 +19,9 @@
     {{ if $citations }}
     <div class="container-fluid section-holder d-flex bg-primary">
       <div class="container-fluid anchor pb-5" id="citations">
-        <h1 class="text-center">Citation Metrics</h1>
+        <h1 class="text-center">{{ cond (eq site.Language.Lang "es") "Métricas de citas" "Citation Metrics" }}</h1>
         <div class="container text-center mb-4">
-          <span class="badge btn-info me-2 p-2">{{ $citations.total_citations }} citations</span>
+          <span class="badge btn-info me-2 p-2">{{ $citations.total_citations }} {{ cond (eq site.Language.Lang "es") "citas" "citations" }}</span>
           <span class="badge btn-info me-2 p-2">h-index {{ $citations.h_index }}</span>
           <span class="badge btn-info p-2">i10-index {{ $citations.i10_index }}</span>
         </div>

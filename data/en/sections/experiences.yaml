@@ -11,7 +11,7 @@ section:
 # Your experiences
 experiences:
  - company:
-      name: University of Granada.
+      name: University of Granada
       url: "https://www.ugr.es"
       location: Granada, Spain
       # company overview
@@ -96,7 +96,7 @@ experiences:
      responsibilities:
        - Design and management of a Web in PHP and MySQL with jquery ajax
  - company:
-      name: University of Jaen.
+      name: University of Jaén
       url: "https://www.ujaen.es/"
       location: Jaen, ES
       # company overview
@@ -114,13 +114,13 @@ experiences:
        - title:  An AI knowledge‐based system for police assistance in crime investigation
          url: "https://onlinelibrary.wiley.com/doi/full/10.1111/exsy.13524"
  - company:
-      name: University College London.
+      name: University College London
       url: "https://www.ucl.ac.uk/"
       location: London, UK
       # company overview
       overview: UCL was rated 2nd in the UK for research power in the Research Excellence Framework 2021. UCL is ranked 8th in the 2022 QS World University Rankings. There have been 30 Nobel Prize laureates amongst UCL’s alumni and current and former staff to date.
    positions:
-   - designation: research collaborator
+   - designation: Research Collaborator
      start: May 2023
      # don't provide end date if you are currently working there. It will be replaced by "Present"
      end: "Present"
@@ -142,7 +142,7 @@ experiences:
        - title: A fuzzy-based medical system for pattern mining in a distributed environment Application to diagnostic and co-morbidity
          url: "https://www.sciencedirect.com/science/article/pii/S1568494622002538" 
  - company:
-      name: SiftyML.
+      name: SiftyML
       url: "http://siftyml.com"
       location: London
       overview: International outbound and inbound parcel processing efficiency increased using Machine Learning.

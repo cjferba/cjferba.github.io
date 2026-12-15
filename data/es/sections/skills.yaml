@@ -1,6 +1,6 @@
 # section information
 section:
-  name: Skills
+  name: Habilidades
   id: skills
   enable: true
   weight: 2
@@ -11,39 +11,25 @@ section:
 # Your Skills.
 # Give a summary of you each skill in the summary section.
 skills:
-- name: Artificial Inteligence
-  logo: "/images/sections/skills/kubernetes.png"
-  summary: "Capable of deploying, managing application on Kubernetes. Experienced in writing Kubernetes controllers for CRDs."
-  url: "https://kubernetes.io/"
+- name: Inteligencia artificial
+  logo: "/images/sections/skills/IA.png"
+  summary: "Investigación y desarrollo de aplicaciones de inteligencia artificial y aprendizaje automático: minería de datos, reglas de asociación, procesamiento del lenguaje natural e IA explicable."
+  url: "https://www.ciencia.gob.es/portal/site/MICINN/menuitem.26172fcf4eb029fa6ec7da6901432ea0/?vgnextoid=70fcdb77ec929610VgnVCM1000001d04140aRCRD&lang_choosen=en"
 
-- name: Data science
-  logo: "/images/sections/skills/go.png"
-  summary: "Using as the main language for professional development. Capable of writing scalable, testable, and maintainable program."
-  url: "https://golang.org/"
-
-- name: Cloud Computing
-  logo: "/images/sections/skills/cloud.png"
-  summary: "Worked with most of the major clouds such as GCP, AWS, Azure etc."
+- name: Big Data
+  logo: "/images/sections/skills/BigData2.png"
+  summary: "Desarrollo de aplicaciones de inteligencia artificial sobre grandes conjuntos de datos. Uso de herramientas de ETL, almacenamiento y procesamiento Big Data."
+  url: "https://ambari.apache.org/"
 
 - name: Docker
   logo: "/images/sections/skills/docker.svg"
-  summary: "Write most of the programs as dockerized container. Experienced with multi-stage, multi-arch build process."
+  summary: "Desarrollo de la mayoría de los programas como contenedores Docker. Experiencia con builds multi-stage y multi-arquitectura."
   url: "https://www.docker.com/"
-
-- name: Prometheus
-  logo: "/images/sections/skills/prometheus.png"
-  summary: "Capable of setup, configure Prometheus metrics. Experienced with PromQL, AlertManager. Also, experienced with writing metric exporters."
-  url: "https://prometheus.io/"
 
 - name: Linux
   logo: "/images/sections/skills/linux.png"
-  summary: "Using as the main operating system. Capable of writing bash/shell scripts."
-
-- name: Git
-  logo: "/images/sections/skills/git.png"
-  summary: "Experienced with git-based development. Mostly, use Github. Also, have experience in working with GitLab."
-  url: "https://git-scm.com/"
+  summary: "Sistema operativo principal de trabajo. Programación de scripts bash/shell."
 
 - name: Python
-  logo: "/images/sections/skills/c++.png"
-  summary: "Know basic C/C++ programming. Used for contest programming and problem solving."
+  logo: "/images/sections/skills/python.png"
+  summary: "Experto en programación en Python. Lenguaje principal para el desarrollo de aplicaciones, algoritmos y resolución de problemas."

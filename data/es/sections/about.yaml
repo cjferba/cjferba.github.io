@@ -1,7 +1,7 @@
 # section information
 section:
-  name: Sobre mi
-  id: Sobre mi
+  name: Sobre mí
+  id: about
   enable: true
   weight: 1
   showOnNavbar: true
@@ -18,7 +18,7 @@ company:
 resume: "files/resume.pdf"
 
 # a summary about you
-summary: 'Soy un apasionado investigador centrado en apliciones de inteligencia artificial al mundo real. Mis apliciones extraen conocimiento oculto de grandes conjuntos de datos en aplicaciones como eficiencia energetica y ciber-crimen. También doy clases en la universidad sobre sistemas operativos, diseño gráfico... A veces, trabajo en algunos proyectos divertidos como desafios de kaggle, etc.'
+summary: 'Soy un investigador apasionado por aplicar la inteligencia artificial a problemas del mundo real. Mis aplicaciones extraen conocimiento oculto de grandes conjuntos de datos en ámbitos como la eficiencia energética y el cibercrimen. También doy clases en la universidad sobre sistemas operativos, diseño gráfico... A veces trabajo en proyectos divertidos, como competiciones de Kaggle.'
   
 # your social links
 # give as many as you want. use font-awesome for the icons.
@@ -31,9 +31,17 @@ socialLinks:
   icon: "fab fa-github"
   url: "https://www.github.com/cjferba"
 
-- name: Stackoverflow
-  icon: "fab fa-stack-overflow"
-  url: "#"
+- name: ORCID
+  icon: "fab fab fa-orcid"
+  url: "https://orcid.org/0000-0002-8809-8676"
+
+- name: Researchgate
+  icon: "fab fa-researchgate"
+  url: "https://www.researchgate.net/profile/Carlos-Fernandez-Basso"
+
+- name: Pubblons
+  icon: "ai ai-google-scholar-square"
+  url: "https://publons.com/researcher/1595122/carlos-fernandez-basso/"
 
 - name: Stackoverflow
   icon: "fab fa-stack-overflow"
@@ -46,6 +54,10 @@ socialLinks:
 - name: Twitter
   icon: "fab fa-twitter"
   url: "https://twitter.com/cjferba?lang=es"
+  
+#- name: Facebook
+ # icon: "fab fa-facebook"
+  #url: "#"
 
 # your soft skills
 # give the percentage between 50 to 100 with 5 intervals.
@@ -63,10 +75,10 @@ softSkills:
 - name: Trabajo duro
   percentage: 85
   color: green
-- name: Facil aprendizaje
+- name: Fácil aprendizaje
   percentage: 85
   color: sky
-- name: Solucion de problemas
+- name: Solución de problemas
   percentage: 85
   color: orange
 # you can also provide color code instead of pre-defined color name
