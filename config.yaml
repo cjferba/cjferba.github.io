@@ -70,6 +70,11 @@ params:
 
   # Toha v4 reads its options from params.features (the old top-level
   # `analytics:` block was ignored, so no analytics was being loaded).
+  # Google Tag Manager container, loaded on every page from
+  # layouts/partials/opengraph.html. Visits are only counted once a GA4
+  # tag is configured inside this container in tagmanager.google.com.
+  googleTagManager: GTM-T52RMFQL
+
   features:
     analytics:
       # Google Universal Analytics (UA-72595181-2) stopped working in July
