@@ -1,0 +1,74 @@
+{{/*
+  Site-level override of the theme's opengraph.html (included in <head> on
+  every page by baseof.html). Adds what search engines and link previews
+  need: page-specific description, canonical URL, hreflang alternates for
+  the English/Spanish versions, absolute og:image, Twitter card and, on the
+  home page, schema.org Person structured data.
+*/}}
+{{ $data        := index site.Data site.Language.Lang }}
+{{ $siteDesc    := $data.site.openGraph.description | default $data.site.description }}
+{{ $description := cond .IsHome $siteDesc (.Description | default .Summary | default $siteDesc) | plainify | strings.TrimSpace }}
+{{ $siteTitle   := $data.site.openGraph.title | default site.Title }}
+{{ $title       := cond .IsHome $siteTitle (printf "%s | %s" .Title $data.author.name) }}
+{{ $type        := cond .IsHome ($data.site.openGraph.type | default "website") "article" }}
+{{ if not .IsPage }}{{ $type = "website" }}{{ end }}
+{{ $imagePath   := $data.site.openGraph.image | default $data.author.image }}
+{{ $image       := "" }}
+{{ with resources.Get $imagePath }}{{ $image = .Permalink }}{{ else }}{{ $image = $imagePath | absURL }}{{ end }}
+
+<link rel="canonical" href="{{ .Permalink }}">
+{{ if .IsTranslated }}
+  {{ range .AllTranslations }}
+<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
+  {{ end }}
+  {{ with index (where .AllTranslations "Language.Lang" site.Sites.Default.Language.Lang) 0 }}
+<link rel="alternate" hreflang="x-default" href="{{ .Permalink }}">
+  {{ end }}
+{{ end }}
+
+<!-- ============ open graph tags ========== -->
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:type" content="{{ $type }}">
+<meta property="og:description" content="{{ $description }}">
+<meta property="og:image" content="{{ $image }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:site_name" content="{{ $data.author.name }}">
+<meta property="og:locale" content="{{ cond (eq site.Language.Lang "es") "es_ES" "en_US" }}">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{{ $title }}">
+<meta name="twitter:description" content="{{ $description }}">
+<meta name="twitter:image" content="{{ $image }}">
+
+{{ if .IsHome }}
+  {{ $about := $data.sections.about }}
+  {{ $sameAs := slice }}
+  {{ range $about.socialLinks }}
+    {{ if hasPrefix .url "http" }}{{ $sameAs = $sameAs | append .url }}{{ end }}
+  {{ end }}
+  {{ $person := dict
+      "@context" "https://schema.org"
+      "@type" "Person"
+      "name" $data.author.name
+      "url" site.BaseURL
+      "image" $image
+      "jobTitle" $about.designation
+      "description" $siteDesc
+      "sameAs" $sameAs
+  }}
+  {{ with $about.company }}
+    {{ $person = merge $person (dict "affiliation" (dict "@type" "CollegeOrUniversity" "name" .name "url" .url)) }}
+  {{ end }}
+  {{ with $data.author.contactInfo.email }}
+    {{ $person = merge $person (dict "email" (printf "mailto:%s" .)) }}
+  {{ end }}
+<script type="application/ld+json">{{ $person | jsonify | safeJS }}</script>
+{{ end }}
+
+{{/* Google Tag Manager (params.googleTagManager in config.yaml) */}}
+{{ with site.Params.googleTagManager }}
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','{{ . }}');</script>
+{{ end }}

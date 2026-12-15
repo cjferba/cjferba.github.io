@@ -47,55 +47,55 @@ experiences:
     - Profesor en el departamento de sistemas y lenguajes informáticos
     - Asignaturas Sistemas operativos, Creación multimedia interactiva y Técnicas de visualización y presentación aplicadas a arquitectura
 
-  - designation: Senior Data scientist
+  - designation: Científico de datos sénior
     start: Mar 2019
     # don't provide end date if you are currently working there. It will be replaced by "Present"
     end: May 2021
     # give some points about what was your responsibilities at the company.
     responsibilities:
-    - Development of AI tools for cyber security, cyber crime.
-    - Creation and design of Big Data tools for the implementation of decision support systems for police and security forces.
-    - Application of artificial intelligence algorithms for texts, social networks, deep web.
+    - Desarrollo de herramientas de IA para ciberseguridad y cibercrimen.
+    - Creación y diseño de herramientas Big Data para sistemas de apoyo a la decisión para policía y fuerzas de seguridad.
+    - Aplicación de algoritmos de inteligencia artificial a textos, redes sociales y deep web.
 
-  - designation: Data scientist
+  - designation: Científico de datos
     start: Nov 2019
     # don't provide end date if you are currently working there. It will be replaced by "Present"
     end: Mar 2019
     # give some points about what was your responsibilities at the company.
     responsibilities:
-    - Designing big data algorithms to improve energy efficiency in non-residential buildings.
-    - Implementing visualisation tools for massive datasets.
-    - Application of artificial intelligence algorithms for cybercrime projects.
+    - Diseño de algoritmos big data para mejorar la eficiencia energética en edificios no residenciales.
+    - Implementación de herramientas de visualización para conjuntos de datos masivos.
+    - Aplicación de algoritmos de inteligencia artificial en proyectos de cibercrimen.
 
 
-  - designation: Data Science
+  - designation: Ciencia de datos
     start: Dic 2017
     end: Nov 2019
     responsibilities:
-    - Development of knowledge extraction algorithms using distributed computation with Spark, hadoop and NoSQL databases (Mongodb).
-    - Big Data cluster management (Cloudera)
-    - Extraction of information in large datasets with the use of machine learning tools for energy efficiency
-    - Project Intelligent data analysis for efficient energy management in distributed facilities
+    - Desarrollo de algoritmos de extracción de conocimiento con computación distribuida en Spark, Hadoop y bases de datos NoSQL (MongoDB).
+    - Gestión de clústeres Big Data (Cloudera).
+    - Extracción de información en grandes conjuntos de datos con herramientas de aprendizaje automático para eficiencia energética.
+    - Proyecto Análisis inteligente de datos para la gestión eficiente de la energía en instalaciones distribuidas.
 
 
 
-  - designation: Scholarship introduction to research
+  - designation: Beca de iniciación a la investigación
     start: Mar 2015
     end: Nov 2015
     responsibilities:
-    - Implementing Big Data analytic processes by fuzzy association rules using MapReduce and Spark technology.
+    - Implementación de procesos analíticos Big Data mediante reglas de asociación difusas con MapReduce y Spark.
 
-  - designation: Collaboration scholarship
+  - designation: Beca de colaboración
     start: Oct 2013
     end: Jun 2014
     responsibilities:
-    - Analysis tool Big Data applied to massive datasets
+    - Herramienta de análisis Big Data aplicada a conjuntos de datos masivos
 
-  - designation: Junior Software Engineer
+  - designation: Ingeniero de software junior
     start: Mar 2013
     end: Aug 2013
     responsibilities:
-    - Design and management of a Web in PHP and MySQL with jquery ajax
+    - Diseño y gestión de una web en PHP y MySQL con jQuery y AJAX
 
 - company:
     name: Universidad de Jaén
@@ -141,10 +141,10 @@ experiences:
 - company:
     name: SiftyML
     url: "http://siftyml.com"
-    location: Londres
+    location: Londres, Reino Unido
     overview: Aumento de la eficiencia en el procesamiento de paquetería internacional (envíos y recepciones) mediante Machine Learning.
   positions:
-  - designation: Full stack developer
+  - designation: Desarrollador full stack
     start: Feb 2022
     end: Mar 2023
     responsibilities:
@@ -155,29 +155,29 @@ experiences:
 - company:
     name: Imperial College London
     url: "https://www.imperial.ac.uk/"
-    location: London
-    overview: Ranked 9th in the world in the QS World University Rankings 2020.
+    location: Londres, Reino Unido
+    overview: Clasificada 9ª del mundo en el QS World University Rankings 2020.
   positions:
-  - designation: Visiting Research Fellow
+  - designation: Investigador visitante
     start: Sep 2018
     end: Dec 2018
     responsibilities:
-    - Development of artificial intelligence tools for energy efficiency
+    - Desarrollo de herramientas de inteligencia artificial para eficiencia energética
 
-  - designation: Visiting Research Fellow
+  - designation: Investigador visitante
     start: Oct 2017
     end: Jan 2018
     responsibilities:
-    - Development of visualization techniques in environments with massive data sets (Big Data)
+    - Desarrollo de técnicas de visualización en entornos con conjuntos de datos masivos (Big Data)
 - company:
     name: Universidad Nacional Internacional de la Rioja (UNIR)
     url: "https://www.unir.net/"
     location: Online
-    overview: The International University of La Rioja is a private Spanish online education university, with headquarters in Logroño and presence in Mexico, Colombia, Ecuador and Peru. In mid-2020 it had more than 48,000 students in official studies, of which more than 17,000 are international.
+    overview: La Universidad Internacional de La Rioja es una universidad privada española de enseñanza online, con sede en Logroño y presencia en México, Colombia, Ecuador y Perú. A mediados de 2020 contaba con más de 48.000 estudiantes en estudios oficiales, de los cuales más de 17.000 eran internacionales.
   positions:
-  - designation: Educational content creator
+  - designation: Creador de contenidos docentes
     start: Dic 2020
     end: Dic 2020
     responsibilities:
-    - Development of syllabus and multimedia content for subjects such as fundamentals of programming for the degree in video game design and creation.
+    - Desarrollo de temarios y contenidos multimedia para asignaturas como Fundamentos de programación del Grado en Diseño y Desarrollo de Videojuegos.
 

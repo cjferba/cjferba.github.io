@@ -1,7 +1,14 @@
 baseURL: https://cjferba.github.io
 
 languageCode: en-us
-title: "Cjferba"
+title: "Carlos Fernández-Basso"
+
+# Generate /robots.txt from layouts/robots.txt (points crawlers at the sitemap)
+enableRobotsTXT: true
+
+# Use each file's last git commit date as the page's last-modified date
+# (shown in the sitemap). The deploy workflow fetches full history for this.
+enableGitInfo: true
 
 # Manage languages
 # For any more details, you can check the official documentation: https://gohugo.io/content-management/multilingual/
@@ -10,9 +17,13 @@ languages:
   en:
     languageName: English
     weight: 1
-#  es:
-#    languageName: Spanish
-#    weight: 2
+  es:
+    languageName: Español
+    weight: 2
+    params:
+      # Spanish labels are longer; one fewer section keeps the navbar on one line
+      topNavbar:
+        maxVisibleSections: 2
 
 # Allow raw html in markdown file
 markup:
@@ -23,16 +34,6 @@ markup:
     startLevel: 2
     endLevel: 8
     ordered: false
-
-# Enable Google Analytics
-analytics:
-  enable: true
-  services:
-    google:
-      id: UA-72595181-2
-
-# Enable Disqus forum
-disqusShortname: does-not-exist
 
 # Enable global emoji support
 enableEmoji: true
@@ -53,13 +54,38 @@ params:
 
   # GitHub repo URL of your site
   gitRepo: https://github.com/cjferba/cjferba.github.io
-  gitBranch: main
+  gitBranch: source
 
   # specify whether you want to write some blog posts or not
   enableBlogPost: false
 
+  # Homepage sections shown directly in the top navbar; the rest go under
+  # a "More" dropdown. Keeps the navbar on one line now that it also holds
+  # the full name and the language selector.
+  topNavbar:
+    maxVisibleSections: 3
+
   # specify whether you want to show Table of Contents in reading page
   enableTOC: true
+
+  # Toha v4 reads its options from params.features (the old top-level
+  # `analytics:` block was ignored, so no analytics was being loaded).
+  # Google Tag Manager container, loaded on every page from
+  # layouts/partials/opengraph.html. Visits are only counted once a GA4
+  # tag is configured inside this container in tagmanager.google.com.
+  googleTagManager: GTM-T52RMFQL
+
+  features:
+    analytics:
+      # Google Universal Analytics (UA-72595181-2) stopped working in July
+      # 2023. Put the GA4 measurement ID (G-XXXXXXXXXX) here and set
+      # enabled: true to start collecting visits again.
+      enabled: false
+      services:
+        google:
+          id: ""
+    toc:
+      enable: true
 
   # Provide newsletter configuration. This feature hasn't been implemented yet.
   # Currently, you can just hide it from the footer.

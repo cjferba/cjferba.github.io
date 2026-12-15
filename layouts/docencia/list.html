@@ -12,6 +12,7 @@
 <section class="content-section" id="content-section">
   <div class="content container-fluid" style="padding-top: 100px;">
 
+    {{ $es := eq site.Language.Lang "es" }}
     {{ $data := (index site.Data site.Language.Lang "teaching") }}
     {{ if not $data }}
       {{ $data = site.Data.en.teaching }}
@@ -21,12 +22,12 @@
       <div class="container-fluid anchor pb-5" id="teaching">
         <h1 class="text-center">{{ $data.page.title }}</h1>
 
-        <h4 class="mt-4">Courses</h4>
+        <h4 class="mt-4">{{ cond $es "Asignaturas" "Courses" }}</h4>
         {{ if $data.courses }}
         <div class="table-responsive">
           <table class="table">
             <thead>
-              <tr><th>Course</th><th>Level</th><th>Institution</th><th>Years</th></tr>
+              <tr><th>{{ cond $es "Asignatura" "Course" }}</th><th>{{ cond $es "Titulación" "Level" }}</th><th>{{ cond $es "Institución" "Institution" }}</th><th>{{ cond $es "Cursos" "Years" }}</th></tr>
             </thead>
             <tbody>
               {{ range $data.courses }}
@@ -41,17 +42,17 @@
           </table>
         </div>
         {{ else }}
-        <p class="text-muted">Coming soon.</p>
+        <p class="text-muted">{{ cond $es "Próximamente." "Coming soon." }}</p>
         {{ end }}
 
-        <h4 class="mt-5">TFG / TFM / Theses supervised</h4>
+        <h4 class="mt-5">{{ cond $es "TFG / TFM / Tesis dirigidas" "TFG / TFM / Theses supervised" }}</h4>
         {{ if $data.theses }}
         {{ $types := slice "TFG" "TFM" "PhD" }}
         <ul class="nav nav-tabs" id="theses-tab" role="tablist">
           {{ range $i, $type := $types }}
           <li class="nav-item" role="presentation">
             <button class="nav-link{{ if eq $i 0 }} active{{ end }}" id="{{ $type | lower }}-tab" data-bs-toggle="tab" data-bs-target="#{{ $type | lower }}-pane" type="button" role="tab" aria-controls="{{ $type | lower }}-pane" aria-selected="{{ if eq $i 0 }}true{{ else }}false{{ end }}">
-              {{ $type }} ({{ len (where $data.theses "type" $type) }})
+              {{ cond (and $es (eq $type "PhD")) "Tesis" $type }} ({{ len (where $data.theses "type" $type) }})
             </button>
           </li>
           {{ end }}
@@ -64,7 +65,7 @@
             <div class="table-responsive">
               <table class="table">
                 <thead>
-                  <tr><th>Title</th><th>Student</th><th>Program</th><th>Year</th><th>Role</th></tr>
+                  <tr><th>{{ cond $es "Título" "Title" }}</th><th>{{ cond $es "Estudiante" "Student" }}</th><th>{{ cond $es "Titulación" "Program" }}</th><th>{{ cond $es "Año" "Year" }}</th><th>{{ cond $es "Rol" "Role" }}</th></tr>
                 </thead>
                 <tbody>
                   {{ range $items }}
@@ -80,13 +81,13 @@
               </table>
             </div>
             {{ else }}
-            <p class="text-muted">Coming soon.</p>
+            <p class="text-muted">{{ cond $es "Próximamente." "Coming soon." }}</p>
             {{ end }}
           </div>
           {{ end }}
         </div>
         {{ else }}
-        <p class="text-muted">Coming soon.</p>
+        <p class="text-muted">{{ cond $es "Próximamente." "Coming soon." }}</p>
         {{ end }}
       </div>
     </div>

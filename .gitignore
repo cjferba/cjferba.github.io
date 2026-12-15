@@ -4,3 +4,10 @@ _site/
 .idea/
 
 .DS_Store
+
+# Hugo / npm build output (regenerated in CI)
+public/
+node_modules/
+package.json
+package-lock.json
+.hugo_build.lock
