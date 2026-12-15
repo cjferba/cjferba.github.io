@@ -7,12 +7,10 @@ image: "images/author/carlos.png"
 # give your some contact information. they will be used in the footer
 contactInfo:
   email: "cjferba@decsai.ugr.es"
-  phone: ""
 
-# some summary about what you do
+# rotating lines under the greeting on the home page
 summary:
-  - I am a Developer
-  - I am a Researcher
-  - I love servers
-  - I work on data science projects
-  - I love to work with some fun projects
+  - Associate Professor at the University of Granada
+  - Researcher in data mining and explainable AI
+  - Working on association rules and Big Data
+  - Teaching AI and information systems

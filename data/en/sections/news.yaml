@@ -1,0 +1,15 @@
+section:
+  name: News
+  id: news
+  enable: true
+  weight: 3
+  showOnNavbar: false
+  template: sections/news.html
+# newest first; text accepts Markdown links
+items:
+- date: Jul 2026
+  text: Appointed Associate Professor (Profesor Permanente Laboral) at the Department of Computer Science and Artificial Intelligence, University of Granada.
+- date: 2026
+  text: "New article: [VizARE: An Intermediate Representation to Support the Visualization of Association Rules in Data Mining](https://doi.org/10.3390/fi18070374), *Future Internet*."
+- date: Feb 2026
+  text: Accredited to Profesor Titular de Universidad by ANECA.

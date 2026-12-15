@@ -1,0 +1,15 @@
+section:
+  name: Novedades
+  id: news
+  enable: true
+  weight: 3
+  showOnNavbar: false
+  template: sections/news.html
+# la más reciente primero; el texto admite enlaces Markdown
+items:
+- date: Jul 2026
+  text: Incorporación como Profesor Permanente Laboral en el Departamento de Ciencias de la Computación e Inteligencia Artificial de la Universidad de Granada.
+- date: 2026
+  text: "Nuevo artículo: [VizARE: An Intermediate Representation to Support the Visualization of Association Rules in Data Mining](https://doi.org/10.3390/fi18070374), *Future Internet*."
+- date: Feb 2026
+  text: Acreditación a Profesor Titular de Universidad por ANECA.

@@ -1,6 +1,6 @@
 # section information
 section:
-  name: Projects
+  name: Proyectos
   id: projects
   enable: false # rendered as its own page at /proyectos/ instead of a homepage anchor
   weight: 5
@@ -10,14 +10,10 @@ section:
 
 # filter buttons
 buttons:
-- name: All
+- name: Todos
   filter: "all"
-- name: Professional
+- name: Profesionales
   filter: "professional"
-- name: Academic
-  filter: "academic"
-- name: Hobby
-  filter: "hobby"
 
 # your projects
 projects:

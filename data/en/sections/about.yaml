@@ -4,7 +4,7 @@ section:
   id: about
   enable: true
   weight: 1
-  showOnNavbar: true
+  showOnNavbar: false
   template: sections/about.html
 
 # your designation
@@ -19,8 +19,20 @@ company:
 # your resume. this file path should be relative to you "static" directory
 resume: "files/resume.pdf"
 
+# extra buttons next to the resume one
+resourceLinks:
+- title: "Full CV"
+  url: /cv/
+
 # a summary about you
-summary: 'I am a passionate researcher focused on applying artificial intelligence to real-world applications.  My applications extract hidden knowledge from large datasets in applications like energy efficiency and cyber-crime. I also teach at the university about operating systems, graphic design... Sometimes, I work on some fun projects like kaggle competitions, etc.'
+summary: |
+  I am an Associate Professor in the Department of Computer Science and Artificial Intelligence at the University of Granada. My research focuses on extracting useful knowledge from large datasets:
+
+  - **Association rules and frequent pattern mining**, including fuzzy and federated approaches
+  - **Big Data and data streams**
+  - **Explainable AI** and **natural language processing**
+
+  applied to energy efficiency, health, cybercrime and customs control. I teach Information Systems Design and Development and Intelligent Data Processing.
 
 # your social links
 # give as many as you want. use font-awesome for the icons.
@@ -41,10 +53,6 @@ socialLinks:
   icon: "fab fa-researchgate"
   url: "https://www.researchgate.net/profile/Carlos-Fernandez-Basso"
 
-- name: Pubblons
-  icon: "ai ai-google-scholar-square"
-  url: "https://publons.com/researcher/1595122/carlos-fernandez-basso/"
-
 - name: Stackoverflow
   icon: "fab fa-stack-overflow"
   url: "https://stackexchange.com/users/2919799/cjferba"
@@ -60,33 +68,3 @@ socialLinks:
 #- name: Facebook
  # icon: "fab fa-facebook"
   #url: "#"
-
-# your soft skills
-# give the percentage between 50 to 100 with 5 intervals.
-# currently supported colors: blue, yellow, pink, green, sky, orange
-softSkills:
-- name: Leadership
-  percentage: 85
-  color: blue
-- name: Team Work
-  percentage: 90
-  color: yellow
-- name: Communication
-  percentage: 85
-  color: pink
-- name: Hard Working
-  percentage: 85
-  color: green
-- name: Fast Learner
-  percentage: 85
-  color: sky
-- name: Problem Solving
-  percentage: 85
-  color: orange
-# you can also provide color code instead of pre-defined color name
-# - name: Example 1
-#   percentage: 75
-#   color: "#00adb5"
-# - name: Example 2
-#   percentage: 65
-#   color: "#8b8383"

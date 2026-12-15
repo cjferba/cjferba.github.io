@@ -1,0 +1,12 @@
+{{/* Home-page "News" section: short dated highlights from data/<lang>/sections/news.yaml */}}
+<div class="container anchor p-lg-5 home-news" id="{{ .section.id }}">
+  <h1 class="text-center">{{ .section.name }}</h1>
+  <ul class="list-unstyled mx-auto mt-4" style="max-width: 820px;">
+    {{ range .items }}
+    <li class="d-flex mb-3">
+      <span class="badge btn-info p-2 me-3 align-self-start" style="min-width: 90px;">{{ .date }}</span>
+      <span>{{ .text | markdownify }}</span>
+    </li>
+    {{ end }}
+  </ul>
+</div>

@@ -1,0 +1,9 @@
+section:
+  name: Publicaciones recientes
+  id: recent-publications
+  enable: true
+  weight: 4
+  showOnNavbar: false
+  template: sections/recent-publications.html
+count: 5
+moreLabel: Todas las publicaciones

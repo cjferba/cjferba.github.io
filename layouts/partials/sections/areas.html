@@ -1,0 +1,18 @@
+{{/* Home-page entry points to the main blocks of the site (data/<lang>/sections/areas.yaml) */}}
+<div class="container anchor p-lg-5 home-areas" id="{{ .section.id }}">
+  <div class="row">
+    {{ range .items }}
+    <div class="col-md-3 col-sm-6 p-2">
+      <a href="{{ .url | relLangURL }}" class="text-decoration-none">
+        <div class="card h-100 text-center">
+          <div class="card-body">
+            <i class="{{ .icon }} fa-2x mb-3"></i>
+            <h5 class="card-title">{{ .title }}</h5>
+            <p class="card-text small text-muted mb-0">{{ .text }}</p>
+          </div>
+        </div>
+      </a>
+    </div>
+    {{ end }}
+  </div>
+</div>

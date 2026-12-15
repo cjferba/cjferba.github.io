@@ -1,0 +1,24 @@
+section:
+  name: Explore
+  id: areas
+  enable: true
+  weight: 2
+  showOnNavbar: false
+  template: sections/areas.html
+items:
+- title: "Research"
+  url: publicaciones/
+  icon: "fas fa-flask"
+  text: "Research lines, publications and citation metrics."
+- title: "Teaching"
+  url: docencia/
+  icon: "fas fa-chalkboard-teacher"
+  text: "Courses taught and TFG/TFM/PhD theses supervised."
+- title: "Projects & Transfer"
+  url: proyectos/
+  icon: "fas fa-project-diagram"
+  text: "Research projects and open-source software."
+- title: "CV"
+  url: cv/
+  icon: "fas fa-id-card"
+  text: "Experience, education and skills."

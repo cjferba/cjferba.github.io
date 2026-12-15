@@ -3,7 +3,7 @@ section:
   name: Education
   id: education
   template: sections/education.html # Use "sections/education-alt.html for alternate template.
-  enable: true
+  enable: false # shown on the /cv/ page instead of the home page
   weight: 4
   showOnNavbar: true
   # Can optionally hide the title in sections
@@ -35,29 +35,7 @@ degrees:
   institution:
     name: Escuela de Organización Industrial
     url: "www.eoi.es"
-  grade: #(optional)
-    scale: CGPA
-    achieved: 4
-    outOf: 4
-  takenCourses: #(optional)
-    # if true, the courses will be rendered as a table otherwise it will render as a list and the grades will be hidden.
-    showGrades: true
-    courses:
-    - name: Introduction and strategy
-      achieved: 4
-      outOf: 4
-    - name: Integration of the new data
-      achieved: 4
-      outOf: 4
-    - name: Information analysis
-      achieved: 4
-      outOf: 4
-    - name: Predictive modelling
-      achieved: 4
-      outOf: 4
-    - name: Use case and applications
-      achieved: 4
-      outOf: 4
+
   publications: #(optional)
   - title: Best Project Award
     url: "#"
@@ -68,26 +46,7 @@ degrees:
   institution:
     name: University of Granada
     url: "www.ugr.es"
-  grade: #(optional)
-    scale: CGPA
-    achieved: 3.5
-    outOf: 4
-  takenCourses: #(optional)
-    # if true, the courses will be rendered as a table otherwise it will render as a list and the grades will be hidden.
-    showGrades: true
-    courses:
-    - name: Data Structures and Algorithm
-      achieved: 3.75
-      outOf: 4
-    - name: Network Security
-      achieved: 3.80
-      outOf: 4
-    - name: Operating System
-      achieved: 3.5
-      outOf: 4
-    - name: Artificial Intelligent
-      achieved: 3.75
-      outOf: 4
+
   publications: #(optional)
   - title: Reglas de asociación difusas en Big Data
     url: "https://digibug.ugr.es/handle/10481/63902"
@@ -100,10 +59,6 @@ degrees:
   institution:
     name: Escuela de Organización Industrial
     url: "www.eoi.es"
-  grade: #(optional)
-    scale: score
-    achieved: 10
-    outOf: 10
 
 - name: B.Sc. in Computer Science & Engineering
   icon: fa-graduation-cap
@@ -111,34 +66,10 @@ degrees:
   institution:
     name: University of Granada
     url: "www.ugr.es"
-  grade: #(optional)
-    scale: CGPA
-    achieved: 7.4
-    outOf: 10
-  takenCourses: #(optional)
-    # if true, the courses will be rendered as a table otherwise it will render as a list and the grades will be hidden.
-    showGrades: true
-    courses:
 
-    - name: Data Structures and Algorithm
-      achieved: 8
-      outOf: 10
-    - name: Programming(Python, Java, Php, C++)
-      achieved: 8.5
-      outOf: 10
-    - name: Operating System
-      achieved: 7.8
-      outOf: 10
-    - name: Databases (MySQL, MongoDB, Oracle)
-      achieved: 9
-      outOf: 10
   publications: #(optional)
   - title: Analytics tool for Big Data applied to massive data sources
     url: "https://es.slideshare.net/secret/F8UdjAMOsRtb0F"
   extracurricularActivities: #(optional)
   - Data Hackathon 
-  - Software development course
-  - Swimming Club
-  - Cyclists' Club
-
 

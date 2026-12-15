@@ -1,0 +1,13 @@
+# Software shown in the "Transfer" part of the Projects page.
+# TODO(Carlos): add a one-line description to each tool.
+title: "Software"
+subtitle: "Open-source tools"
+tools:
+- name: ARMxtend
+  url: https://cjferba.github.io/ARMxtend/
+  icon: fas fa-code
+  text: ""
+- name: TSxtend
+  url: https://github.com/ugritlab/TSxtend
+  icon: fab fa-github
+  text: ""

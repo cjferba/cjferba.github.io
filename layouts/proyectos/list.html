@@ -18,6 +18,31 @@
       {{ end }}
       {{ partial "sections/projects.html" $data }}
     </div>
+
+    {{/* Transfer: software tools (data/<lang>/software.yaml) */}}
+    {{ with index site.Data site.Language.Lang "software" }}
+    <div class="container-fluid section-holder d-flex bg-secondary">
+      <div class="container anchor p-lg-5" id="software">
+        <h1 class="text-center">{{ .title }}</h1>
+        <p class="text-center text-muted">{{ .subtitle }}</p>
+        <div class="row justify-content-center">
+          {{ range .tools }}
+          <div class="col-md-4 col-sm-12 p-2">
+            <a href="{{ .url }}" target="_blank" rel="noopener" class="text-decoration-none">
+              <div class="card h-100 text-center">
+                <div class="card-body">
+                  <i class="{{ .icon }} fa-2x mb-2"></i>
+                  <h5 class="card-title">{{ .name }}</h5>
+                  {{ with .text }}<p class="card-text small mb-0">{{ . }}</p>{{ end }}
+                </div>
+              </div>
+            </a>
+          </div>
+          {{ end }}
+        </div>
+      </div>
+    </div>
+    {{ end }}
   </div>
 </section>
 {{ end }}

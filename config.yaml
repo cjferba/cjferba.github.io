@@ -20,10 +20,6 @@ languages:
   es:
     languageName: Español
     weight: 2
-    params:
-      # Spanish labels are longer; one fewer section keeps the navbar on one line
-      topNavbar:
-        maxVisibleSections: 2
 
 # Allow raw html in markdown file
 markup:
@@ -59,12 +55,6 @@ params:
   # specify whether you want to write some blog posts or not
   enableBlogPost: false
 
-  # Homepage sections shown directly in the top navbar; the rest go under
-  # a "More" dropdown. Keeps the navbar on one line now that it also holds
-  # the full name and the language selector.
-  topNavbar:
-    maxVisibleSections: 3
-
   # specify whether you want to show Table of Contents in reading page
   enableTOC: true
 
@@ -86,11 +76,14 @@ params:
           id: ""
     toc:
       enable: true
+    # light/dark theme switcher in the navbar
+    darkMode:
+      enable: true
 
   # Provide newsletter configuration. This feature hasn't been implemented yet.
   # Currently, you can just hide it from the footer.
   newsletter:
-    enable: true
+    enable: false
 # Use Hugo modules to add theme
 module:
   imports:
@@ -104,9 +97,6 @@ module:
     target: static/files
   - source: ./node_modules/katex/dist/fonts
     target: static/fonts
-
-darkMode:
-  enable: true
 
 support:
   enable: false
