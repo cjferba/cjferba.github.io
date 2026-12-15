@@ -1,4 +1,4 @@
 ---
-title: Publications
-description: Publications by Carlos Fernandez-Basso, with citation metrics.
+title: Research
+description: "Research of Carlos Fernández-Basso: research lines, publications and citation metrics."
 ---

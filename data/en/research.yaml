@@ -1,0 +1,14 @@
+# Research lines shown at the top of the Research page (/publicaciones/)
+lines:
+- title: Association rules and pattern mining
+  icon: fas fa-project-diagram
+  text: Fuzzy, federated and Big Data algorithms to discover frequent patterns and association rules, and ways to visualise and interpret them.
+- title: Big Data and data streams
+  icon: fas fa-database
+  text: Scalable knowledge extraction with Spark and distributed computing, including real-time analysis of data streams.
+- title: Explainable AI and NLP
+  icon: fas fa-comments
+  text: Explainable models and natural language processing, such as blame and responsibility attribution in human-AI systems.
+- title: Applications
+  icon: fas fa-bolt
+  text: Energy efficiency in buildings, health, cybercrime and police assistance, and customs control.

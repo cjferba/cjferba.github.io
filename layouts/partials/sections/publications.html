@@ -1,50 +1,82 @@
-{{ $sectionID := replace (lower .section.name) " " "-"  }}
-{{ if .section.id }}
-  {{ $sectionID = .section.id }}
-{{ end }}
+{{/* Publications list: search box, type and year filters, entries grouped by
+     year in a compact, readable format. Filtering is done by
+     assets/scripts/sections/publications.js. */}}
+{{ $es := eq site.Language.Lang "es" }}
+{{ $sectionID := .section.id | default (replace (lower .section.name) " " "-") }}
 
 {{ $years := slice }}
-{{ range .publications }}
-  {{ if .publishedIn.date }}
-    {{ $years = $years | append .publishedIn.date }}
-  {{ end }}
-{{ end }}
-{{ $years = uniq $years }}
-{{ $years = sort $years "value" "desc" }}
+{{ range .publications }}{{ with .publishedIn.date }}{{ $years = $years | append . }}{{ end }}{{ end }}
+{{ $years = sort (uniq $years) "value" "desc" }}
 
-<div class="container-fluid anchor pb-5 publications-section" id="{{ $sectionID }}">
-  {{ if not (.section.hideTitle) }}
-    <h1 class="text-center">
-        <span id="{{ $sectionID }}"></span>{{ .section.name }}</h1>
-  {{ else }}
-    <h1 class="text-center" style="display: none">
-        <span id="{{ $sectionID }}"></span>{{ .section.name }}</h1>
-  {{ end }}
-  <div class="container ms-auto text-center">
-    <div class="btn-group flex-wrap" role="pub-group" id="publication-filter-buttons">
-      {{ range .buttons }}
-      <button type="button" class="btn btn-dark pub-filtr-control" data-filter="pub-{{ .filter }}">
-        {{ .name }}
-      </button>
-      {{ end }}
+{{ $typeNames := dict }}
+{{ range .buttons }}{{ if ne .filter "all" }}{{ $typeNames = merge $typeNames (dict .filter .name) }}{{ end }}{{ end }}
+
+<div class="container anchor pb-5 publications-section pub-list-section" id="{{ $sectionID }}">
+  {{ if not .section.hideTitle }}<h1 class="text-center">{{ .section.name }}</h1>{{ end }}
+
+  <div class="pub-toolbar">
+    <input type="search" class="form-control pub-search" id="pub-search"
+      placeholder="{{ cond $es "Buscar por título, autor o revista…" "Search by title, author or venue…" }}"
+      aria-label="{{ cond $es "Buscar publicaciones" "Search publications" }}">
+    <div class="pub-filters">
+      <div class="pub-type-chips" role="group" aria-label="{{ cond $es "Tipo" "Type" }}">
+        {{ range .buttons }}
+        <button type="button" class="pub-chip{{ if eq .filter "all" }} active{{ end }}" data-type="{{ .filter }}">{{ .name }}</button>
+        {{ end }}
+      </div>
+      <select class="form-select pub-year-select" id="pub-year" aria-label="{{ cond $es "Año" "Year" }}">
+        <option value="all">{{ cond $es "Todos los años" "All years" }}</option>
+        {{ range $years }}<option value="{{ . }}">{{ . }}</option>{{ end }}
+      </select>
     </div>
+    <div class="pub-count text-muted small" id="pub-count"
+      data-label-one="{{ cond $es "publicación" "publication" }}"
+      data-label-many="{{ cond $es "publicaciones" "publications" }}"></div>
   </div>
-  {{ if $years }}
-  <div class="container ms-auto text-center mt-2">
-    <div class="btn-group flex-wrap" role="pub-year-group" id="publication-year-filter-buttons">
-      {{ range $years }}
-      <button type="button" class="btn btn-outline-dark pub-filtr-control" data-multifilter="y-{{ . }}">
-        {{ . }}
-      </button>
+
+  <div id="pub-list">
+    {{ range $year := $years }}
+    <div class="pub-year-group" data-year="{{ $year }}">
+      <h3 class="pub-year">{{ $year }}</h3>
+      {{ range where $.publications "publishedIn.date" $year }}
+        {{ $type := index (.categories | default (slice "other")) 0 }}
+        {{ $cites := "" }}
+        {{ range .tags }}{{ if in (lower .) "cit" }}{{ $cites = index (findRE `\d+` .) 0 }}{{ end }}{{ end }}
+        {{ $authors := slice }}
+        {{ range .authors }}{{ $authors = $authors | append .name }}{{ end }}
+        <article class="pub-item pub-type-{{ $type }}" data-type="{{ delimit (.categories | default (slice "other")) " " }}" data-year="{{ $year }}"
+          data-search="{{ lower (printf "%s %s %s" .title (delimit $authors " ") .publishedIn.name) }}">
+          <div class="pub-meta-top">
+            <span class="pub-type-label">{{ index $typeNames $type | default $type }}</span>
+            {{ with .quartile }}<span class="badge quartile-badge quartile-{{ . | lower }}">{{ . }}</span>{{ end }}
+            {{ with $cites }}<span class="pub-cites"><i class="fas fa-quote-right"></i> {{ . }} {{ cond $es "citas" "citations" }}</span>{{ end }}
+          </div>
+          <h5 class="pub-title">
+            {{ with .paper.url }}<a href="{{ . }}" target="_blank" rel="noopener">{{ end }}{{ .title }}{{ with .paper.url }}</a>{{ end }}
+          </h5>
+          <div class="pub-authors">
+            {{ range $i, $a := .authors }}{{ if $i }}, {{ end }}{{ if in (lower $a.name) "basso" }}<strong>{{ $a.name }}</strong>{{ else }}{{ $a.name }}{{ end }}{{ end }}
+          </div>
+          <div class="pub-venue">
+            {{ with .publishedIn.url }}<a href="{{ . }}" target="_blank" rel="noopener">{{ end }}<em>{{ .publishedIn.name }}</em>{{ with .publishedIn.url }}</a>{{ end }}
+          </div>
+          <div class="pub-actions">
+            {{ with .paper.summary }}
+            <details class="pub-abstract">
+              <summary>{{ cond $es "Resumen" "Abstract" }}</summary>
+              <p>{{ . | markdownify }}</p>
+            </details>
+            {{ end }}
+            {{ with .paper.url }}
+            <a class="pub-link" href="{{ . }}" target="_blank" rel="noopener">
+              <i class="fas fa-external-link-alt"></i> {{ if in . "doi.org" }}DOI{{ else }}{{ cond $es "Ver publicación" "View publication" }}{{ end }}
+            </a>
+            {{ end }}
+          </div>
+        </article>
       {{ end }}
     </div>
-  </div>
-  {{ end }}
-  <div class="container filtr-publications">
-    <div class="row" id="publication-card-holder">
-      {{ range .publications }}
-        {{ partial "cards/publication" . }}
-      {{ end }}
-    </div>
+    {{ end }}
+    <p class="text-center text-muted pub-empty" id="pub-empty" hidden>{{ cond $es "No hay publicaciones que coincidan con la búsqueda." "No publications match your search." }}</p>
   </div>
 </div>

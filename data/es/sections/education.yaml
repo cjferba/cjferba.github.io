@@ -3,7 +3,7 @@ section:
   name: Formación
   id: education
   template: sections/education.html # Use "sections/education-alt.html for alternate template.
-  enable: true
+  enable: false # shown on the /cv/ page instead of the home page
   weight: 4
   showOnNavbar: true
   # Can optionally hide the title in sections
@@ -35,29 +35,7 @@ degrees:
   institution:
     name: Escuela de Organización Industrial
     url: "www.eoi.es"
-  grade: #(optional)
-    scale: CGPA
-    achieved: 4
-    outOf: 4
-  takenCourses: #(optional)
-    # if true, the courses will be rendered as a table otherwise it will render as a list and the grades will be hidden.
-    showGrades: true
-    courses:
-    - name: Introducción y estrategia
-      achieved: 4
-      outOf: 4
-    - name: Integración de los nuevos datos
-      achieved: 4
-      outOf: 4
-    - name: Análisis de la información
-      achieved: 4
-      outOf: 4
-    - name: Modelado predictivo
-      achieved: 4
-      outOf: 4
-    - name: Casos de uso y aplicaciones
-      achieved: 4
-      outOf: 4
+
   publications: #(optional)
   - title: Premio al mejor proyecto
     url: "#"
@@ -68,26 +46,7 @@ degrees:
   institution:
     name: Universidad de Granada
     url: "www.ugr.es"
-  grade: #(optional)
-    scale: CGPA
-    achieved: 3.5
-    outOf: 4
-  takenCourses: #(optional)
-    # if true, the courses will be rendered as a table otherwise it will render as a list and the grades will be hidden.
-    showGrades: true
-    courses:
-    - name: Estructuras de datos y algoritmos
-      achieved: 3.75
-      outOf: 4
-    - name: Seguridad en redes
-      achieved: 3.80
-      outOf: 4
-    - name: Sistemas operativos
-      achieved: 3.5
-      outOf: 4
-    - name: Inteligencia artificial
-      achieved: 3.75
-      outOf: 4
+
   publications: #(optional)
   - title: Reglas de asociación difusas en Big Data
     url: "https://digibug.ugr.es/handle/10481/63902"
@@ -100,10 +59,6 @@ degrees:
   institution:
     name: Escuela de Organización Industrial
     url: "www.eoi.es"
-  grade: #(optional)
-    scale: Nota
-    achieved: 10
-    outOf: 10
 
 - name: Grado en Ingeniería Informática
   icon: fa-graduation-cap
@@ -111,32 +66,9 @@ degrees:
   institution:
     name: Universidad de Granada
     url: "www.ugr.es"
-  grade: #(optional)
-    scale: Nota media
-    achieved: 7.4
-    outOf: 10
-  takenCourses: #(optional)
-    # if true, the courses will be rendered as a table otherwise it will render as a list and the grades will be hidden.
-    showGrades: true
-    courses:
 
-    - name: Estructuras de datos y algoritmos
-      achieved: 8
-      outOf: 10
-    - name: Programación (Python, Java, PHP, C++)
-      achieved: 8.5
-      outOf: 10
-    - name: Sistemas operativos
-      achieved: 7.8
-      outOf: 10
-    - name: Bases de datos (MySQL, MongoDB, Oracle)
-      achieved: 9
-      outOf: 10
   publications: #(optional)
   - title: Herramienta de análisis Big Data aplicada a fuentes de datos masivas
     url: "https://es.slideshare.net/secret/F8UdjAMOsRtb0F"
   extracurricularActivities: #(optional)
   - Data Hackathon
-  - Curso de desarrollo de software
-  - Club de natación
-  - Club ciclista

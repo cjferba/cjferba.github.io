@@ -1,0 +1,39 @@
+{{/* Home-page preview of the latest publications. Reads the same data as the
+     Publications page (data/<lang>/sections/publications.yaml). */}}
+{{ $data := index site.Data site.Language.Lang "sections" "publications" }}
+{{ $count := .count | default 5 }}
+{{ $pubs := first $count $data.publications }}{{/* the data file is kept newest first */}}
+<div class="container anchor p-lg-5 home-publications" id="{{ .section.id }}">
+  <h1 class="text-center">{{ .section.name }}</h1>
+  <ul class="list-unstyled mx-auto mt-4" style="max-width: 900px;">
+    {{ range $pubs }}
+    <li class="mb-4">
+      <div class="fw-bold">
+        {{ with .paper.url }}<a href="{{ . }}" target="_blank" rel="noopener">{{ end }}{{ .title }}{{ with .paper.url }}</a>{{ end }}
+      </div>
+      <div class="small">
+        {{ $names := slice }}
+        {{ range .authors }}
+          {{ if in (lower .name) "basso" }}{{ $names = $names | append (printf "<strong>%s</strong>" .name) }}{{ else }}{{ $names = $names | append .name }}{{ end }}
+        {{ end }}
+        {{ delimit $names ", " | safeHTML }}
+      </div>
+      <div class="small text-muted">
+        {{ .publishedIn.name }} · {{ .publishedIn.date }}
+        {{ with .quartile }}<span class="badge quartile-badge quartile-{{ . | lower }} ms-1">{{ . }}</span>{{ end }}
+      </div>
+    </li>
+    {{ end }}
+  </ul>
+  <div class="text-center">
+    <a class="btn btn-dark" href="{{ "publicaciones/" | relLangURL }}">{{ .moreLabel }}</a>
+  </div>
+</div>
+<style>
+  /* same quartile colours as the Publications page (assets/styles/sections/publications.scss) */
+  .home-publications .quartile-badge { font-weight: 700; }
+  .home-publications .quartile-q1 { background-color: #d4af37; color: #212121; }
+  .home-publications .quartile-q2 { background-color: #b0b6bb; color: #212121; }
+  .home-publications .quartile-q3 { background-color: #c98a4b; color: #212121; }
+  .home-publications .quartile-q4 { background-color: #8a8a8a; color: #fff; }
+</style>

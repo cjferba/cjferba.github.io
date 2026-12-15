@@ -1,0 +1,8 @@
+section:
+  name: Proyectos en curso
+  id: current-projects
+  enable: true
+  weight: 5
+  showOnNavbar: false
+  template: sections/current-projects.html
+moreLabel: Todos los proyectos

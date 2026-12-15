@@ -4,7 +4,7 @@ section:
   id: about
   enable: true
   weight: 1
-  showOnNavbar: true
+  showOnNavbar: false
   template: sections/about.html
 
 # your designation
@@ -17,8 +17,20 @@ company:
 # your resume. this file path should be relative to you "static" directory
 resume: "files/resume.pdf"
 
+# extra buttons next to the resume one
+resourceLinks:
+- title: "CV completo"
+  url: /es/cv/
+
 # a summary about you
-summary: 'Soy un investigador apasionado por aplicar la inteligencia artificial a problemas del mundo real. Mis aplicaciones extraen conocimiento oculto de grandes conjuntos de datos en ámbitos como la eficiencia energética y el cibercrimen. También doy clases en la universidad sobre sistemas operativos, diseño gráfico... A veces trabajo en proyectos divertidos, como competiciones de Kaggle.'
+summary: |
+  Soy Profesor Permanente Laboral en el Departamento de Ciencias de la Computación e Inteligencia Artificial de la Universidad de Granada y miembro del grupo de investigación IDBIS (Bases de Datos y Sistemas de Información Inteligentes). Mi investigación se centra en extraer conocimiento útil de grandes conjuntos de datos:
+
+  - **Reglas de asociación y minería de patrones frecuentes**, incluidos enfoques difusos y federados
+  - **Big Data y flujos de datos**
+  - **IA explicable** y **procesamiento del lenguaje natural**
+
+  aplicados a la eficiencia energética, la salud, el cibercrimen y el control aduanero. Imparto Diseño y Desarrollo de Sistemas de Información y Tratamiento Inteligente de Datos.
   
 # your social links
 # give as many as you want. use font-awesome for the icons.
@@ -35,13 +47,21 @@ socialLinks:
   icon: "fab fab fa-orcid"
   url: "https://orcid.org/0000-0002-8809-8676"
 
+- name: Google Scholar
+  icon: "fab fa-google-scholar"
+  url: "https://scholar.google.com/citations?user=-voHZTUAAAAJ"
+
+- name: Scopus
+  icon: "fas fa-book-open"
+  url: "https://www.scopus.com/authid/detail.url?authorId=57204458107"
+
+- name: dblp
+  icon: "fas fa-database"
+  url: "https://dblp.org/pid/231/7581"
+
 - name: Researchgate
   icon: "fab fa-researchgate"
   url: "https://www.researchgate.net/profile/Carlos-Fernandez-Basso"
-
-- name: Pubblons
-  icon: "ai ai-google-scholar-square"
-  url: "https://publons.com/researcher/1595122/carlos-fernandez-basso/"
 
 - name: Stackoverflow
   icon: "fab fa-stack-overflow"
@@ -58,33 +78,3 @@ socialLinks:
 #- name: Facebook
  # icon: "fab fa-facebook"
   #url: "#"
-
-# your soft skills
-# give the percentage between 50 to 100 with 5 intervals.
-# currently supported colors: blue, yellow, pink, green, sky, orange
-softSkills:
-- name: Liderazgo
-  percentage: 85
-  color: blue
-- name: Trabajo en equipo
-  percentage: 90
-  color: yellow
-- name: Comunicación
-  percentage: 85
-  color: pink
-- name: Trabajo duro
-  percentage: 85
-  color: green
-- name: Fácil aprendizaje
-  percentage: 85
-  color: sky
-- name: Solución de problemas
-  percentage: 85
-  color: orange
-# you can also provide color code instead of pre-defined color name
-# - name: Example 1
-#   percentage: 75
-#   color: "#00adb5"
-# - name: Example 2
-#   percentage: 65
-#   color: "#8b8383"

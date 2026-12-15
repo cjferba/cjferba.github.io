@@ -1,6 +1,6 @@
 # section information
 section:
-  name: Projects
+  name: Proyectos
   id: projects
   enable: false # rendered as its own page at /proyectos/ instead of a homepage anchor
   weight: 5
@@ -10,14 +10,10 @@ section:
 
 # filter buttons
 buttons:
-- name: All
+- name: Todos
   filter: "all"
-- name: Professional
+- name: Profesionales
   filter: "professional"
-- name: Academic
-  filter: "academic"
-- name: Hobby
-  filter: "hobby"
 
 # your projects
 projects:
@@ -72,34 +68,48 @@ y (2) optimizar el cálculo de planes operativos sin usar conocimiento heurísti
 - name: CUSTOMAI
   role: Colaborador
   timeline: "Actual"
-  url: "https://produccioncientifica.ugr.es/investigadores/453606/proyectos"
+  url: "https://produccioncientifica.ugr.es/proyectos/1532104/detalle"
   summary: "Tecnologías de IA para mejorar las capacidades, la eficiencia y la eficacia en aduanas."
   tags: ["professional", "AI", "Security"]
 
 - name: BAG-INTEL
   role: Colaborador
-  timeline: "Actual"
-  url: "https://produccioncientifica.ugr.es/investigadores/453606/proyectos"
+  timeline: "2026"
+  url: "https://produccioncientifica.ugr.es/proyectos/662042/detalle"
   summary: "Sistema inteligente para mejorar la eficiencia y eficacia del control aduanero del equipaje de pasajeros procedentes de vuelos internacionales."
   tags: ["professional", "AI", "Security"]
 
 - name: Transformers federados con datos sensibles multimodales
   role: Colaborador
   timeline: "Actual"
-  url: "https://produccioncientifica.ugr.es/investigadores/453606/proyectos"
+  url: "https://produccioncientifica.ugr.es/proyectos/1383277/detalle"
   summary: "Transformers federados con datos sensibles multimodales para el aprendizaje seguro y la colaboración en entornos distribuidos, con aplicaciones en salud."
   tags: ["professional", "health", "Federated Learning"]
 
-- name: BIDSAT - Big Data Stream Analysis Toolbox
+- name: Aprendizaje federado flexible con fuentes heterogéneas
   role: Colaborador
+  timeline: "2025"
+  url: "https://produccioncientifica.ugr.es/proyectos/265466/detalle"
+  summary: "Aprendizaje federado flexible con fuentes heterogéneas para preservar la seguridad y la privacidad de los datos, con aplicaciones en salud."
+  tags: ["professional", "health", "Federated Learning"]
+
+- name: Monitorización de la desinformación con IA
+  role: Colaborador
+  timeline: "2025"
+  url: "https://produccioncientifica.ugr.es/proyectos/265631/detalle"
+  summary: "Monitorización de la desinformación y su impacto social mediante inteligencia artificial, aplicada a la seguridad de la sociedad."
+  tags: ["professional", "social media", "misinformation"]
+
+- name: BIDSAT - Big Data Stream Analysis Toolbox
+  role: Investigador principal (co-IP)
   timeline: "2023"
-  url: "https://produccioncientifica.ugr.es/investigadores/453606/proyectos"
+  url: "https://produccioncientifica.ugr.es/proyectos/340898/detalle"
   summary: "Big Data Stream Analysis Toolbox, aplicado a un caso de uso real para la detección de cyberbullying."
   tags: ["professional", "cyber-crime", "Big Data"]
 
 - name: SAPIENS
   role: Colaborador
   timeline: "2022"
-  url: "https://produccioncientifica.ugr.es/investigadores/453606/proyectos"
+  url: "https://produccioncientifica.ugr.es/proyectos/265244/detalle"
   summary: "Análisis de tendencias y desinformación desde una perspectiva temporal en redes sociales."
   tags: ["professional", "social media", "misinformation"]

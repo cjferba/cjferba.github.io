@@ -7,13 +7,15 @@ description: "Carlos Fernández-Basso, profesor de Ciencias de la Computación e
 # specify the list of custom menus that you want to show in the top navbar.
 # they will be separated by a divider from the main menus.
 customMenus:
-- name: Publicaciones
-  url: /publicaciones/
+- name: Investigación
+  url: /es/publicaciones/
+  showOnFooter: true
 - name: Docencia
-  url: /docencia/
-- name: Proyectos
-  url: /proyectos/
-- name: ARMxtend
-  url: https://cjferba.github.io/ARMxtend/
-- name: TSxtend
-  url: https://github.com/ugritlab/TSxtend
+  url: /es/docencia/
+  showOnFooter: true
+- name: Proyectos y transferencia
+  url: /es/proyectos/
+  showOnFooter: true
+- name: CV
+  url: /es/cv/
+  showOnFooter: true

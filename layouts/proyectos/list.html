@@ -11,13 +11,86 @@
 {{ define "content" }}
 <section class="content-section" id="content-section">
   <div class="content container-fluid" style="padding-top: 100px;">
-    <div class="container-fluid section-holder d-flex bg-primary">
-      {{ $data := (index site.Data site.Language.Lang "sections" "projects") }}
-      {{ if not $data }}
-        {{ $data = index site.Data.sections "projects" }}
+    {{ $es := eq site.Language.Lang "es" }}
+    {{ $data := index site.Data site.Language.Lang "sections" "projects" }}
+    {{/* split into ongoing and finished, finished sorted by end year (newest first) */}}
+    {{ $current := slice }}
+    {{ $finished := slice }}
+    {{ range $data.projects }}
+      {{ if in (slice "Current" "Actual") .timeline }}
+        {{ $current = $current | append . }}
+      {{ else }}
+        {{ $yrs := findRE `\d{4}` (string .timeline) }}
+        {{ $end := cond (gt (len $yrs) 0) (index $yrs (sub (len $yrs) 1)) "0" }}
+        {{ $finished = $finished | append (dict "end" $end "p" .) }}
       {{ end }}
-      {{ partial "sections/projects.html" $data }}
+    {{ end }}
+    {{ $finishedSorted := slice }}
+    {{ range sort $finished "end" "desc" }}{{ $finishedSorted = $finishedSorted | append .p }}{{ end }}
+
+    <div class="container-fluid section-holder d-flex bg-primary">
+      <div class="container anchor p-lg-5 projects-page" id="projects">
+        <h1 class="text-center">{{ .Title }}</h1>
+        <p class="text-center text-muted">{{ cond $es "Proyectos de investigación competitivos en los que participo." "Competitive research projects I take part in." }}</p>
+
+        {{ range $g := slice (dict "items" $current "done" false "title" (cond $es "En curso" "Ongoing")) (dict "items" $finishedSorted "done" true "title" (cond $es "Finalizados" "Completed")) }}
+          {{ if $g.items }}
+          <h2 class="proj-group-title{{ if $g.done }} done{{ end }}"><span class="dot"></span>{{ $g.title }} <small>({{ len $g.items }})</small></h2>
+          {{ range $g.items }}
+            {{ $funding := slice }}
+            {{ $topics := slice }}
+            {{ range .tags }}
+              {{ if in (lower .) "project" }}{{ $funding = $funding | append . }}{{ else if ne (lower .) "professional" }}{{ $topics = $topics | append . }}{{ end }}
+            {{ end }}
+            {{ $isPI := or (in (lower .role) "principal") (in (lower .role) "ip") }}
+            <article class="proj-item{{ if $g.done }} done{{ end }}">
+              <div class="proj-logo">
+                {{ with .logo }}{{ with resources.Get . }}<img src="{{ .RelPermalink }}" alt="">{{ else }}<img src="{{ . | relURL }}" alt="">{{ end }}{{ else }}<span>{{ substr .name 0 2 | upper }}</span>{{ end }}
+              </div>
+              <div class="proj-body">
+                <div class="proj-head">
+                  <h3 class="proj-name">{{ .name }}</h3>
+                  <span class="proj-period"><i class="far fa-calendar-alt me-1"></i>{{ .timeline }}</span>
+                </div>
+                <div class="proj-badges">
+                  <span class="proj-badge{{ if $isPI }} role-pi{{ end }}"><i class="fas fa-user me-1"></i>{{ .role }}</span>
+                  {{ range $funding }}<span class="proj-badge funding"><i class="fas fa-landmark me-1"></i>{{ if $es }}{{ replace (replace . "National project" "Proyecto nacional") "EU project" "Proyecto europeo" }}{{ else }}{{ . }}{{ end }}</span>{{ end }}
+                  {{ range $topics }}<span class="proj-badge">{{ . }}</span>{{ end }}
+                </div>
+                <p class="proj-summary">{{ .summary | markdownify }}</p>
+                {{ with .url }}<a class="proj-link" href="{{ . }}" target="_blank" rel="noopener"><i class="fas fa-external-link-alt me-1"></i>{{ cond $es "Ficha del proyecto" "Project page" }}</a>{{ end }}
+              </div>
+            </article>
+          {{ end }}
+          {{ end }}
+        {{ end }}
+      </div>
     </div>
+
+    {{/* Transfer: software tools (data/<lang>/software.yaml) */}}
+    {{ with index site.Data site.Language.Lang "software" }}
+    <div class="container-fluid section-holder d-flex bg-secondary">
+      <div class="container anchor p-lg-5" id="software">
+        <h1 class="text-center">{{ .title }}</h1>
+        <p class="text-center text-muted">{{ .subtitle }}</p>
+        <div class="row justify-content-center">
+          {{ range .tools }}
+          <div class="col-md-4 col-sm-12 p-2">
+            <a href="{{ .url }}" target="_blank" rel="noopener" class="text-decoration-none">
+              <div class="card h-100 text-center">
+                <div class="card-body">
+                  <i class="{{ .icon }} fa-2x mb-2"></i>
+                  <h5 class="card-title">{{ .name }}</h5>
+                  {{ with .text }}<p class="card-text small mb-0">{{ . }}</p>{{ end }}
+                </div>
+              </div>
+            </a>
+          </div>
+          {{ end }}
+        </div>
+      </div>
+    </div>
+    {{ end }}
   </div>
 </section>
 {{ end }}

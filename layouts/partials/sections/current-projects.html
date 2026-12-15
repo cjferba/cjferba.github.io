@@ -1,0 +1,23 @@
+{{/* Home-page preview of ongoing projects (timeline "Current"/"Actual") from
+     data/<lang>/sections/projects.yaml. */}}
+{{ $data := index site.Data site.Language.Lang "sections" "projects" }}
+{{ $current := slice }}
+{{ range $data.projects }}
+  {{ if in (slice "Current" "Actual") .timeline }}{{ $current = $current | append . }}{{ end }}
+{{ end }}
+<div class="container anchor p-lg-5 home-projects" id="{{ .section.id }}">
+  <h1 class="text-center">{{ .section.name }}</h1>
+  <div class="row mt-4">
+    {{ range $current }}
+    <div class="col-md-4 col-sm-12 p-2">
+      <div class="card h-100">
+        <div class="card-header"><h5 class="card-title mb-0">{{ .name }}</h5></div>
+        <div class="card-body"><p class="mb-0">{{ .summary | markdownify }}</p></div>
+      </div>
+    </div>
+    {{ end }}
+  </div>
+  <div class="text-center mt-3">
+    <a class="btn btn-dark" href="{{ "proyectos/" | relLangURL }}">{{ .moreLabel }}</a>
+  </div>
+</div>

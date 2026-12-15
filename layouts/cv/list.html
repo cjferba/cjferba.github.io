@@ -1,0 +1,42 @@
+{{ define "header" }}
+<meta name="description" content="{{ if .Description }}{{ .Description }}{{ else }}{{ .Title }}{{ end }}" />
+{{ end }}
+
+{{ define "navbar" }}
+  {{ partial "navigators/navbar.html" . }}
+{{ end }}
+
+{{ define "sidebar" }}{{ end }}
+
+{{/* CV page: renders the experience, education and skills data (which no
+     longer appear on the home page) with the theme's own section templates. */}}
+{{ define "content" }}
+{{ $es := eq site.Language.Lang "es" }}
+{{ $sections := index site.Data site.Language.Lang "sections" }}
+{{ $about := $sections.about }}
+<section class="content-section" id="content-section">
+  <div class="content container-fluid" style="padding-top: 100px;">
+    <div class="container-fluid section-holder d-flex bg-primary">
+      <div class="container anchor p-lg-5 text-center" id="cv">
+        <h1>{{ .Title }}</h1>
+        {{ with $about.resume }}
+        <a href="{{ . | relURL }}" target="_blank" rel="noopener" class="btn btn-dark mt-2">
+          <i class="fas fa-file-pdf me-1"></i> {{ cond $es "Descargar CV en PDF" "Download PDF CV" }}
+        </a>
+        {{ end }}
+      </div>
+    </div>
+    {{ $background := "bg-secondary" }}
+    {{ range slice "experiences" "education" "skills" }}
+      {{ with index $sections . }}
+      <div class="container-fluid section-holder d-flex {{ $background }}">
+        {{ if .section.template }}{{ partial .section.template . }}{{ else }}{{ partial (printf "sections/%s.html" .section.id) . }}{{ end }}
+      </div>
+      {{ $background = cond (eq $background "bg-primary") "bg-secondary" "bg-primary" }}
+      {{ end }}
+    {{ end }}
+  </div>
+</section>
+{{ end }}
+
+{{ define "toc" }}{{ end }}

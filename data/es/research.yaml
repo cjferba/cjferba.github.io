@@ -1,0 +1,14 @@
+# Líneas de investigación al principio de la página de Investigación (/es/publicaciones/)
+lines:
+- title: Reglas de asociación y minería de patrones
+  icon: fas fa-project-diagram
+  text: Algoritmos difusos, federados y Big Data para descubrir patrones frecuentes y reglas de asociación, y formas de visualizarlos e interpretarlos.
+- title: Big Data y flujos de datos
+  icon: fas fa-database
+  text: Extracción de conocimiento escalable con Spark y computación distribuida, incluido el análisis en tiempo real de flujos de datos.
+- title: IA explicable y PLN
+  icon: fas fa-comments
+  text: Modelos explicables y procesamiento del lenguaje natural, como la atribución de culpa y responsabilidad en sistemas humano-IA.
+- title: Aplicaciones
+  icon: fas fa-bolt
+  text: Eficiencia energética en edificios, salud, cibercrimen y apoyo a la investigación policial, y control aduanero.
