@@ -26,7 +26,7 @@ resourceLinks:
 
 # a summary about you
 summary: |
-  I am an Associate Professor in the Department of Computer Science and Artificial Intelligence at the University of Granada. My research focuses on extracting useful knowledge from large datasets:
+  I am an Associate Professor in the Department of Computer Science and Artificial Intelligence at the University of Granada, and a member of the IDBIS research group (Intelligent Databases and Information Systems). My research focuses on extracting useful knowledge from large datasets:
 
   - **Association rules and frequent pattern mining**, including fuzzy and federated approaches
   - **Big Data and data streams**
@@ -48,6 +48,18 @@ socialLinks:
 - name: ORCID
   icon: "fab fab fa-orcid"
   url: "https://orcid.org/0000-0002-8809-8676"
+
+- name: Google Scholar
+  icon: "fab fa-google-scholar"
+  url: "https://scholar.google.com/citations?user=-voHZTUAAAAJ"
+
+- name: Scopus
+  icon: "fas fa-book-open"
+  url: "https://www.scopus.com/authid/detail.url?authorId=57204458107"
+
+- name: dblp
+  icon: "fas fa-database"
+  url: "https://dblp.org/pid/231/7581"
 
 - name: Researchgate
   icon: "fab fa-researchgate"

@@ -24,7 +24,7 @@ resourceLinks:
 
 # a summary about you
 summary: |
-  Soy Profesor Permanente Laboral en el Departamento de Ciencias de la Computación e Inteligencia Artificial de la Universidad de Granada. Mi investigación se centra en extraer conocimiento útil de grandes conjuntos de datos:
+  Soy Profesor Permanente Laboral en el Departamento de Ciencias de la Computación e Inteligencia Artificial de la Universidad de Granada y miembro del grupo de investigación IDBIS (Bases de Datos y Sistemas de Información Inteligentes). Mi investigación se centra en extraer conocimiento útil de grandes conjuntos de datos:
 
   - **Reglas de asociación y minería de patrones frecuentes**, incluidos enfoques difusos y federados
   - **Big Data y flujos de datos**
@@ -46,6 +46,18 @@ socialLinks:
 - name: ORCID
   icon: "fab fab fa-orcid"
   url: "https://orcid.org/0000-0002-8809-8676"
+
+- name: Google Scholar
+  icon: "fab fa-google-scholar"
+  url: "https://scholar.google.com/citations?user=-voHZTUAAAAJ"
+
+- name: Scopus
+  icon: "fas fa-book-open"
+  url: "https://www.scopus.com/authid/detail.url?authorId=57204458107"
+
+- name: dblp
+  icon: "fas fa-database"
+  url: "https://dblp.org/pid/231/7581"
 
 - name: Researchgate
   icon: "fab fa-researchgate"

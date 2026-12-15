@@ -68,35 +68,49 @@ and (2) optimizing the computation of operational plans without using heuristic 
 - name: CUSTOMAI
   role: Contributor
   timeline: "Current"
-  url: "https://produccioncientifica.ugr.es/investigadores/453606/proyectos"
+  url: "https://produccioncientifica.ugr.es/proyectos/1532104/detalle"
   summary: "AI technologies for enhancing capabilities, greater efficiency and effectiveness for customs."
   tags: ["professional", "AI", "Security"]
 
 - name: BAG-INTEL
   role: Contributor
-  timeline: "Current"
-  url: "https://produccioncientifica.ugr.es/investigadores/453606/proyectos"
+  timeline: "2026"
+  url: "https://produccioncientifica.ugr.es/proyectos/662042/detalle"
   summary: "Intelligent system for improved efficiency and effectiveness of the customs control of passenger baggage from international flight arrivals."
   tags: ["professional", "AI", "Security"]
 
 - name: Federated Transformers for Multimodal Sensitive Data
   role: Contributor
   timeline: "Current"
-  url: "https://produccioncientifica.ugr.es/investigadores/453606/proyectos"
+  url: "https://produccioncientifica.ugr.es/proyectos/1383277/detalle"
   summary: "Federated transformers with multimodal sensitive data for secure learning and collaboration in distributed environments, with applications in health."
   tags: ["professional", "health", "Federated Learning"]
 
-- name: BIDSAT - Big Data Stream Analysis Toolbox
+- name: Flexible Federated Learning with Heterogeneous Sources
   role: Contributor
+  timeline: "2025"
+  url: "https://produccioncientifica.ugr.es/proyectos/265466/detalle"
+  summary: "Flexible federated learning with heterogeneous sources to preserve data security and privacy, with applications in health."
+  tags: ["professional", "health", "Federated Learning"]
+
+- name: Disinformation Monitoring with AI
+  role: Contributor
+  timeline: "2025"
+  url: "https://produccioncientifica.ugr.es/proyectos/265631/detalle"
+  summary: "Monitoring disinformation and its social impact with artificial intelligence, applied to the security of society."
+  tags: ["professional", "social media", "misinformation"]
+
+- name: BIDSAT - Big Data Stream Analysis Toolbox
+  role: Co-Principal Investigator
   timeline: "2023"
-  url: "https://produccioncientifica.ugr.es/investigadores/453606/proyectos"
+  url: "https://produccioncientifica.ugr.es/proyectos/340898/detalle"
   summary: "Big Data Stream Analysis Toolbox, applied to a real use case for cyberbullying detection."
   tags: ["professional", "cyber-crime", "Big Data"]
 
 - name: SAPIENS
   role: Contributor
   timeline: "2022"
-  url: "https://produccioncientifica.ugr.es/investigadores/453606/proyectos"
+  url: "https://produccioncientifica.ugr.es/proyectos/265244/detalle"
   summary: "Analysis of trends and misinformation from a temporal perspective in social networks."
   tags: ["professional", "social media", "misinformation"]
 
