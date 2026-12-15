@@ -5,3 +5,179 @@
 .about-section .social-link {
   flex-wrap: wrap;
 }
+
+// ---------------------------------------------------------------------------
+// Publications list (layouts/partials/sections/publications.html)
+// ---------------------------------------------------------------------------
+.pub-list-section {
+  max-width: 980px;
+
+  .pub-toolbar {
+    position: sticky;
+    top: 64px;
+    z-index: 5;
+    background: get-light-color('bg-secondary');
+    padding: 0.75rem 0;
+    margin-bottom: 0.5rem;
+  }
+  .pub-search { margin-bottom: 0.6rem; }
+  .pub-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .pub-type-chips { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+  .pub-chip {
+    border: 1px solid get-light-color('accent-color');
+    background: transparent;
+    color: get-light-color('accent-color');
+    border-radius: 999px;
+    padding: 0.2rem 0.9rem;
+    font-size: 0.9rem;
+    &.active, &:hover { background: get-light-color('accent-color'); color: #fff; }
+  }
+  .pub-year-select { width: auto; min-width: 10rem; }
+  .pub-count { margin-top: 0.4rem; }
+
+  .pub-year {
+    font-size: 1.4rem;
+    color: get-light-color('accent-color');
+    border-bottom: 1px solid rgba(100, 116, 139, 0.3);
+    padding-bottom: 0.3rem;
+    margin: 1.8rem 0 0.8rem;
+  }
+  .pub-item {
+    background: get-light-color('bg-card');
+    border-left: 4px solid get-light-color('accent-color');
+    border-radius: 6px;
+    padding: 0.9rem 1.1rem;
+    margin-bottom: 0.8rem;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.06);
+    &.pub-type-conference { border-left-color: #7c3aed; }
+    &.pub-type-book-chapter { border-left-color: #d97706; }
+  }
+  .pub-meta-top {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+    font-size: 0.78rem;
+    margin-bottom: 0.3rem;
+  }
+  .pub-type-label {
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    font-weight: 700;
+    color: get-light-color('muted-text-color');
+  }
+  .pub-cites { color: get-light-color('muted-text-color'); }
+  .pub-title {
+    font-size: 1.05rem;
+    line-height: 1.4;
+    margin-bottom: 0.3rem;
+    a { color: get-light-color('heading-color'); text-decoration: none; }
+    a:hover { color: get-light-color('accent-color'); }
+  }
+  .pub-authors { font-size: 0.9rem; }
+  .pub-venue {
+    font-size: 0.9rem;
+    color: get-light-color('muted-text-color');
+    a { color: inherit; }
+  }
+  .pub-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: flex-start;
+    margin-top: 0.4rem;
+    font-size: 0.85rem;
+  }
+  .pub-abstract {
+    flex: 1 1 100%;
+    order: 2;
+    summary { cursor: pointer; color: get-light-color('accent-color'); display: inline; }
+    p { margin: 0.5rem 0 0; font-size: 0.9rem; text-align: justify; }
+  }
+  .pub-abstract:not([open]) { flex: 0 0 auto; order: 0; }
+  .pub-link { color: get-light-color('accent-color'); }
+}
+
+html[data-theme='dark'] .pub-list-section {
+  .pub-toolbar { background: get-dark-color('bg-secondary'); }
+  .pub-item { background: get-dark-color('bg-card'); }
+  .pub-title a { color: get-dark-color('heading-color'); }
+}
+
+// ---------------------------------------------------------------------------
+// Projects page (layouts/proyectos/list.html)
+// ---------------------------------------------------------------------------
+.projects-page {
+  max-width: 1080px;
+
+  .proj-group-title {
+    font-size: 1.3rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: get-light-color('muted-text-color');
+    margin: 2rem 0 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    .dot { width: 10px; height: 10px; border-radius: 50%; background: #16a34a; display: inline-block; }
+    &.done .dot { background: get-light-color('muted-text-color'); }
+  }
+  .proj-item {
+    display: flex;
+    gap: 1.2rem;
+    background: get-light-color('bg-card');
+    border-radius: 8px;
+    padding: 1.1rem 1.3rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+    border-top: 3px solid get-light-color('accent-color');
+  }
+  .proj-item.done { border-top-color: #cbd5e1; }
+  .proj-badge { display: inline-block; }
+  .proj-badge::first-letter { text-transform: uppercase; }
+  .proj-logo {
+    flex: 0 0 64px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: get-light-color('bg-primary');
+    border-radius: 8px;
+    img { max-width: 52px; max-height: 52px; }
+    span { font-weight: 700; color: get-light-color('accent-color'); font-size: 1.2rem; }
+  }
+  .proj-body { flex: 1; min-width: 0; }
+  .proj-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.4rem 1rem; }
+  .proj-name { font-size: 1.15rem; margin: 0; color: get-light-color('heading-color'); }
+  .proj-period { color: get-light-color('muted-text-color'); font-size: 0.9rem; white-space: nowrap; }
+  .proj-badges { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.45rem 0; }
+  .proj-badge {
+    font-size: 0.75rem;
+    border-radius: 4px;
+    padding: 0.15rem 0.55rem;
+    background: get-light-color('bg-secondary');
+    color: get-light-color('text-color');
+    &.role-pi { background: #fef3c7; color: #92400e; font-weight: 700; }
+    &.funding { background: #e0f2fe; color: #075985; }
+  }
+  .proj-summary { font-size: 0.95rem; margin: 0; }
+  .proj-link { font-size: 0.85rem; margin-top: 0.5rem; display: inline-block; }
+
+  @media (max-width: 576px) {
+    .proj-item { flex-direction: column; gap: 0.6rem; }
+    .proj-logo { width: 44px; height: 44px; align-self: flex-start; font-size: 0.85rem; }
+  }
+}
+
+html[data-theme='dark'] .projects-page {
+  .proj-item { background: get-dark-color('bg-card'); }
+  .proj-logo { background: get-dark-color('bg-primary'); }
+  .proj-name { color: get-dark-color('heading-color'); }
+  .proj-badge { background: get-dark-color('bg-secondary'); color: get-dark-color('text-color'); }
+}
