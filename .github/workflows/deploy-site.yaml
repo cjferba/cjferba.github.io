@@ -23,7 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     # checkout to the commit that has been pushed
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v7
       with:
         # full history so enableGitInfo can give each page a real
         # last-modified date (used in the sitemap)
